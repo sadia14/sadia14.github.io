@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sadia Kamal</title>
+<meta name="description" content="Sadia Kamal, Computer Science PhD student at UMBC working on multimodal AI, video understanding, self-supervised learning and explainable medical imaging.">
+<meta property="og:title" content="Sadia Kamal, PhD student at UMBC">
+<meta property="og:description" content="Multimodal AI, video understanding, self-supervised learning and explainable medical imaging.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="name" href="#about">Sadia Kamal</a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#publications">Publications</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#service">Awards &amp; service</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ABOUT -->
+<section id="about" data-tab>
+  <div class="hero">
+    <div class="intro">
+      <h1>I build multimodal AI that can show its reasoning.</h1>
+      <p>I’m Sadia Kamal, a Computer Science PhD student at the University of Maryland Baltimore County. I work on video understanding, self-supervised learning and explainable medical imaging.</p>
+      <p class="links">
+        <a class="btn" href="Sadia_Kamal_CV.pdf">Download CV</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=3CAWF1IAAAAJ">Google Scholar</a>
+        <a href="https://github.com/sadia14">GitHub</a>
+        <a href="https://www.linkedin.com/in/sadia14/">LinkedIn</a>
+      </p>
+    </div>
+    <figure>
+      <svg viewBox="0 0 520 400" role="img" aria-label="Drawing of a skin lesion with a highlighted region that matches the selected diagnostic phrase">
+        <defs>
+          <radialGradient id="heat"><stop offset="0" stop-color="#fff3a0" stop-opacity=".95"/><stop offset=".35" stop-color="#ffc933" stop-opacity=".8"/><stop offset=".7" stop-color="#ff6a3d" stop-opacity=".45"/><stop offset="1" stop-color="#ff6a3d" stop-opacity="0"/></radialGradient>
+          <linearGradient id="les" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5573f"/><stop offset="1" stop-color="#5a2525"/></linearGradient>
+          <pattern id="net" width="22" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(12)"><path d="M11 0v7L0 13v12l11 6v7M11 7l11 6v12l-11 6" fill="none" stroke="#3b1518" stroke-width="2.6" opacity=".6"/></pattern>
+          <clipPath id="c"><path d="M150 108c40-52 96-32 134-50 48-20 104 18 112 66 6 34 38 52 26 100-10 44-54 46-78 78-32 40-92 30-124 14-36-18-86-10-104-56-16-42 8-68 2-96-4-22 14-34 32-56z"/></clipPath>
+        </defs>
+        <path d="M134 102c42-62 104-42 146-60 56-24 122 18 132 74 6 38 40 58 26 112-12 50-58 52-84 86-36 46-102 34-138 16-40-20-96-12-116-64-18-46 8-76 2-106-4-26 14-34 32-58z" fill="#d98a72" opacity=".6"/>
+        <g clip-path="url(#c)">
+          <rect width="520" height="400" fill="url(#les)"/>
+          <path d="M0 0h236c-14 50 44 84 22 132-20 44 34 92-4 140l-40 128H0z" fill="url(#net)"/>
+          <path d="M270 210c30-34 84-26 92 8 6 34-34 60-70 50-32-8-42-36-22-58z" fill="#7f8fb8" opacity=".75"/>
+          <g fill="#2f1014"><circle cx="318" cy="112" r="9"/><circle cx="346" cy="134" r="6"/><circle cx="296" cy="134" r="5"/><circle cx="372" cy="164" r="7"/><circle cx="238" cy="286" r="6"/><circle cx="208" cy="268" r="8"/></g>
+        </g>
+        <ellipse id="spot" rx="92" ry="78" fill="url(#heat)"/>
+        <ellipse id="ring" rx="82" ry="68" fill="none" stroke="var(--mark)" stroke-width="4" stroke-dasharray="11 8" stroke-linecap="round"/>
+      </svg>
+      <div class="phrases" role="group" aria-label="Diagnostic phrase">
+        <button id="p-net" data-x="172" data-y="190" aria-pressed="true">pigment network</button>
+        <button id="p-veil" data-x="312" data-y="230" aria-pressed="false">blue-white veil</button>
+        <button id="p-border" data-x="396" data-y="128" aria-pressed="false">irregular border</button>
+      </div>
+      <figcaption>Pick a phrase to see the evidence for it. This is a drawing of the idea behind <a href="https://arxiv.org/abs/2501.06887">MedGrad E-CLIP</a>, not model output.</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap two">
+    <div>
+      <h2>Research</h2>
+      <p>My doctoral work applies AI to clinical diagnostics: multimodal frameworks that help bridge the gap between doctors and patients, and explainable AI methods that make a model’s decision something a person can check.</p>
+      <p>As a research intern at Comcast I developed vision-language methods for understanding sports video. At Mayo Clinic I applied JEPA-based models to ultrasound video. I also study LLM-based agents, including how their memory goes wrong.</p>
+      <h3>Interests</h3>
+      <ul class="tags"><li>Multimodal AI</li><li>Video understanding</li><li>Self-supervised learning</li><li>Explainable AI</li><li>Medical imaging</li><li>LLM agents</li></ul>
+    </div>
+    <div>
+      <h2>Recent news</h2>
+      <dl class="news">
+        <dt>Oct 2026</dt><dd>Paper on <a href="https://arxiv.org/abs/2610.37583">zero-shot soccer event spotting</a> at IEEE ISM 2026.</dd>
+        <dt>Jun 2026</dt><dd>Joined Comcast’s Content Discovery Team as an AI Research Intern for the summer.</dd>
+        <dt>May 2026</dt><dd><a href="https://arxiv.org/abs/2605.29463">Honest Lying</a>, on memory confabulation in agents, at an ICML 2026 workshop.</dd>
+        <dt>Mar 2026</dt><dd><a href="https://arxiv.org/abs/2602.13305">WildfireVLM</a> at IGARSS 2026.</dd>
+        <dt>Feb 2026</dt><dd>Built <a href="https://github.com/sadia14/HealthDetection">VetAI</a> at TreeHacks, Stanford, with a travel grant.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS: copy one <li> to add a paper -->
+<section id="publications" data-tab>
+  <div class="wrap">
+    <h1>Publications</h1>
+    <p class="lead">The current list is also on <a href="https://scholar.google.com/citations?hl=en&amp;user=3CAWF1IAAAAJ">Google Scholar</a>.</p>
+    <div class="row"><h2>2026</h2><ul class="papers">
+      <li><h3><a href="https://arxiv.org/abs/2610.37583">Zero-Shot Multimodal Event Spotting in Soccer Broadcasts</a></h3>
+        <p class="venue">IEEE International Symposium on Multimedia (ISM) 2026</p><p>Work done during my Comcast internship.</p></li>
+      <li><h3><a href="https://arxiv.org/abs/2605.29463">Honest Lying: Understanding Memory Confabulation in Reflexive Agents</a></h3>
+        <p>Prakhar Dixit, <b>Sadia Kamal</b>, Tim Oates</p><p class="venue">ICML 2026 Workshop on Failure Modes in Agentic AI</p></li>
+      <li><h3><a href="https://arxiv.org/abs/2602.13305">WildfireVLM: AI-powered Analysis for Early Wildfire Detection and Risk Assessment Using Satellite Imagery</a></h3>
+        <p>Aydin Ayanzadeh, Prakhar Dixit, <b>Sadia Kamal</b>, Milton Halem</p><p class="venue">IGARSS 2026</p></li>
+    </ul></div>
+    <div class="row"><h2>2025</h2><ul class="papers">
+      <li><h3><a href="https://arxiv.org/abs/2508.05019">Skin-SOAP: A Weakly Supervised Framework for Generating Structured SOAP Notes</a></h3>
+        <p><b>Sadia Kamal</b>, Tim Oates, Joy Wan</p><p class="venue">IJCAI 2025 Workshops</p></li>
+      <li><h3><a href="https://arxiv.org/abs/2506.10328">Towards Scalable SOAP Note Generation: A Weakly Supervised Multimodal Framework</a></h3>
+        <p><b>Sadia Kamal</b>, Tim Oates, Joy Wan</p><p class="venue">CVPR 2025</p></li>
+      <li><h3><a href="https://arxiv.org/abs/2501.06887">MedGrad E-CLIP: Enhancing Trust and Transparency in AI-Driven Skin Lesion Diagnosis</a></h3>
+        <p><b>Sadia Kamal</b>, Tim Oates</p><p class="venue">WACV 2025</p><p><a href="https://github.com/sadia14/MedGrad-E-CLIP-WACV-2025">Code</a></p></li>
+    </ul></div>
+    <div class="row"><h2>2024</h2><ul class="papers">
+      <li><h3><a href="https://link.springer.com/article/10.1007/s11227-024-06494-y">DVTXAI: A Novel Deep Vision Transformer with an Explainable AI-based Framework and its Application in Agriculture</a></h3>
+        <p class="venue">The Journal of Supercomputing</p></li>
+      <li><h3><a href="https://link.springer.com/article/10.1007/s10846-024-02074-7">Emerging Frontiers in Human–Robot Interaction</a></h3>
+        <p>Farshad Safavi, Parthan Olikkal, Dingyi Pei, <b>Sadia Kamal</b>, Helen Meyerson, Varsha Penumalee, Ramana Vinjamuri</p><p class="venue">Journal of Intelligent &amp; Robotic Systems</p></li>
+    </ul></div>
+    <div class="row"><h2>2021</h2><ul class="papers">
+      <li><h3><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0259051">Alteration of the corpus callosum in patients with Alzheimer’s disease: Deep learning-based assessment</a></h3>
+        <p><b>Sadia Kamal</b>, Ingyu Park, Yeo Jin Kim, Yun Joong Kim, Unjoo Lee</p><p class="venue">PLOS ONE</p></li>
+    </ul></div>
+    <div class="row"><h2>2018</h2><ul class="papers">
+      <li><h3><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07613905">Feature Analysis for Mice Behaviours Detection</a></h3>
+        <p class="venue">Korean Information Science Society</p></li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" data-tab>
+  <div class="wrap">
+    <h1>Experience</h1>
+    <article class="row"><p class="when">Jun – Aug 2026<br>Washington, DC</p><div>
+      <h2>AI Research Intern, <a href="https://corporate.comcast.com/">Comcast</a></h2>
+      <p>Content Discovery Team, Media and Technology Organization</p>
+      <ul class="figs"><li><b>72.02%</b> F1 at a 5-second tolerance</li><li><b>82.61%</b> recall at a 5-second tolerance</li><li><b>72.2%</b> lower inference cost</li></ul>
+      <ul>
+        <li>Developed a zero-shot multimodal pipeline that detects, classifies and temporally localizes soccer events in full-length broadcasts, using visual storyboards and aligned commentary with no task-specific fine-tuning.</li>
+        <li>Evaluated on three matches with 130 annotated events, outperforming SoccerNet-trained CALF and NetVLAD++ baselines in a cross-dataset evaluation.</li>
+        <li>Cut inference cost by using compact storyboards instead of individual frames, while improving detection F1 in a single-match ablation.</li>
+        <li>Implemented temporal consolidation and evidence-grounded excitement scoring, with natural-language explanations, to rank events for highlight selection.</li>
+      </ul></div></article>
+    <article class="row"><p class="when">May – Aug 2025<br>Rochester, Minnesota</p><div>
+      <h2>Research Intern, <a href="https://www.mayoclinic.org/">Mayo Clinic</a></h2>
+      <ul>
+        <li>Worked with JEPA-based world models for self-supervised representation learning on thyroid ultrasound videos, supporting downstream classification and generation.</li>
+        <li>Built scalable ingestion and preprocessing pipelines for very large ultrasound video datasets, enabling large-scale self-supervised training and evaluation.</li>
+      </ul></div></article>
+    <article class="row"><p class="when">Aug 2022 – present<br>Baltimore, Maryland</p><div>
+      <h2>Teaching Assistant, <a href="https://umbc.edu/">UMBC</a></h2>
+      <ul>
+        <li>Supported undergraduate and graduate courses including Data Structures (CMSC 341), Data Science (CMSC 462) and Machine Learning (CMSC 478).</li>
+        <li>Mentored and advised more than 200 students, ran lab sessions, held office hours, and graded programming assignments and exams.</li>
+      </ul></div></article>
+    <article class="row"><p class="when">Jun – Aug 2023<br>Baltimore, Maryland</p><div>
+      <h2>Research Assistant, <a href="https://umbc.edu/">UMBC</a></h2>
+      <p>Sensorimotor Control Laboratory</p>
+      <ul>
+        <li>Designed and implemented EEG-based classification models for motor imagery tasks.</li>
+        <li>Improved classification accuracy by 14% through feature engineering and model tuning.</li>
+      </ul></div></article>
+    <article class="row"><p class="when">Dec 2020 – Sep 2021<br>Hatfield, United Kingdom</p><div>
+      <h2>Researcher, <a href="https://www.herts.ac.uk/">University of Hertfordshire</a></h2>
+      <ul>
+        <li>Designed EEG-based emotion recognition models using machine learning.</li>
+        <li>Analyzed connectivity features and time-frequency signals for emotion classification.</li>
+      </ul></div></article>
+    <article class="row"><p class="when">Mar 2018 – Feb 2020<br>South Korea</p><div>
+      <h2>Research Assistant, <a href="https://www.hallym.ac.kr/sites/hallym_en/index.do">Hallym University</a></h2>
+      <ul>
+        <li>Applied machine learning to segment brain MRI and classify neurodegenerative disease.</li>
+        <li>Implemented a U-Net for automated corpus callosum segmentation, reaching 91.83% accuracy, and improved classification performance by 11% through better preprocessing and feature extraction.</li>
+      </ul></div></article>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" data-tab>
+  <div class="wrap">
+    <h1>Projects</h1>
+    <article class="row"><p class="when">Feb 2026<br>TreeHacks, Stanford</p><div>
+      <h2>VetAI</h2>
+      <p>A multimodal veterinary assistant that vets can use hands-free, combining image and voice input for real-time diagnostic reasoning.</p>
+      <ul>
+        <li>FastAPI backend orchestrating speech-to-text, vision-language reasoning, evidence retrieval and text-to-speech.</li>
+        <li>Structured responses with diagnosis confidence, urgency level and cost guidance in about 15 seconds per observation.</li>
+      </ul>
+      <p><a href="https://github.com/sadia14/HealthDetection">View VetAI on GitHub</a></p></div></article>
+    <article class="row"><p class="when">Mar 2025</p><div>
+      <h2>MedDataSearchAgent</h2>
+      <p>An agent that searches Hugging Face and retrieves publicly available medical datasets for any medical keyword.</p>
+      <p><a href="https://huggingface.co/spaces/SadiaK14/MedDataSearchAgent/tree/main">View MedDataSearchAgent on Hugging Face</a></p></div></article>
+    <article class="row"><p class="when">Jan 2025</p><div>
+      <h2>MedGrad E-CLIP</h2>
+      <p>An entropy-weighted gradient explainability method that connects fine-grained visual cues in dermoscopic images with the matching diagnostic criteria.</p>
+      <ul><li>Fine-tuned OpenAI CLIP (ViT-B/16) on dermoscopic image–text pairs to classify 17 lesion types.</li></ul>
+      <p><a href="https://github.com/sadia14/MedGrad-E-CLIP-WACV-2025">View MedGrad E-CLIP on GitHub</a></p></div></article>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" data-tab>
+  <div class="wrap">
+    <h1>Education</h1>
+    <article class="row"><p class="when">Sep 2022 – present<br>Baltimore, Maryland</p><div>
+      <h2>PhD, Computer Science and Engineering</h2>
+      <p>University of Maryland Baltimore County. GPA 3.62.</p>
+      <ul>
+        <li>AI for clinical diagnostics and explainable medical imaging.</li>
+        <li>Multimodal frameworks that bridge the gap between doctors and patients.</li>
+        <li>Trustworthy, transparent solutions through explainable AI (XAI) methods.</li>
+      </ul></div></article>
+    <article class="row"><p class="when">Mar 2018 – Feb 2020<br>Chuncheon, South Korea</p><div>
+      <h2>MS, Electronics Engineering</h2>
+      <p>Hallym University. GPA 3.9.</p>
+      <p>Thesis: Automatic feature extraction of midbrain and corpus callosum from human brain MRI.</p></div></article>
+    <article class="row"><p class="when">Aug 2013 – May 2017<br>Lucknow, India</p><div>
+      <h2>BTech, Computer Science and Engineering</h2>
+      <p>Babasaheb Bhimrao Ambedkar University (Central University). GPA 3.8.</p></div></article>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" data-tab>
+  <div class="wrap">
+    <h1>Skills</h1>
+    <div class="row"><h2>Programming</h2><ul class="tags"><li>Python</li><li>C/C++</li><li>MATLAB</li><li>Java</li></ul></div>
+    <div class="row"><h2>Computer vision and multimodal AI</h2><ul class="tags"><li>Vision-language models</li><li>CLIP</li><li>Vision Transformers</li><li>U-Net</li><li>Video understanding</li><li>Image classification</li><li>Image segmentation</li><li>Medical image analysis</li><li>EEG signal analysis</li><li>Time-frequency analysis</li><li>OpenCV</li></ul></div>
+    <div class="row"><h2>LLMs and NLP</h2><ul class="tags"><li>Agentic LLM systems</li><li>Tool use</li><li>Planning</li><li>Verification</li><li>Memory</li><li>Retrieval-augmented generation</li><li>LLaMA</li><li>Prompt engineering</li><li>Natural language processing</li></ul></div>
+    <div class="row"><h2>Machine learning</h2><ul class="tags"><li>Deep learning</li><li>TensorFlow</li><li>Keras</li><li>scikit-learn</li><li>Logistic regression</li><li>Statistical classification</li><li>Feature engineering</li><li>Data preprocessing</li><li>Model evaluation</li><li>Model tuning</li></ul></div>
+    <div class="row"><h2>Databases</h2><ul class="tags"><li>SQL</li><li>MySQL</li><li>MongoDB</li><li>Relational database systems</li></ul></div>
+    <div class="row"><h2>Development tools</h2><ul class="tags"><li>Git</li><li>GitHub</li><li>FastAPI</li><li>VS Code</li></ul></div>
+  </div>
+</section>
+
+<!-- AWARDS & SERVICE -->
+<section id="service" data-tab>
+  <div class="wrap">
+    <h1>Awards and service</h1>
+    <div class="row"><h2>Awards</h2><dl class="news">
+      <dt>Feb 2026</dt><dd><b>TreeHacks Travel Grant</b>, Stanford University, to attend TreeHacks 2026.</dd>
+      <dt>Feb 2025</dt><dd><b>UMBC Travel Grant</b>, to attend WACV 2025 in Tucson, Arizona.</dd></dl></div>
+    <div class="row"><h2>Reviewing</h2><dl class="news">
+      <dt>2026</dt><dd>MetaAgents Workshop, NeurIPS</dd>
+      <dt>2026</dt><dd>MURE Workshop, AAAI</dd>
+      <dt>2025</dt><dd>Multi-Turn Interactions in Large Language Models (MTI-LLM) Workshop, NeurIPS</dd>
+      <dt>2025</dt><dd>Talks and posters, SciPy</dd>
+      <dt>2024</dt><dd>Medical &amp; Biological Engineering &amp; Computing (MBEC)</dd></dl></div>
+    <div class="row"><h2>Judging</h2><dl class="news">
+      <dt>2026</dt><dd>Hackathon judge, NCHacks</dd>
+      <dt>2026</dt><dd>Hackathon judge, VTHacks</dd></dl></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div><h2>Contact</h2><p><a href="mailto:sheikh.sadia14@gmail.com">sheikh.sadia14@gmail.com</a><br>Baltimore, Maryland</p></div>
+  <p class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=3CAWF1IAAAAJ">Google Scholar</a><a href="https://github.com/sadia14">GitHub</a><a href="https://www.linkedin.com/in/sadia14/">LinkedIn</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
