@@ -56,6 +56,8 @@ h1+.row,.lead+.row{margin-top:32px}
 .logo{display:grid;place-items:center;width:150px;height:96px;margin-bottom:14px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .logo img{display:block;max-width:100%;max-height:70px;width:auto;height:auto}
 .logo.umbc{padding:0;background:#feb415}.logo.umbc img{max-height:94px}
+#education .logo{height:140px;padding:10px 12px}#education .logo img{max-height:118px}
+#education .logo.umbc{padding:0}#education .logo.umbc img{max-height:138px}
 .row .papers{list-style:none;margin:0;padding:0;max-width:none}
 .papers li+li{margin-top:26px}.papers p{margin:5px 0 0}
 .papers a{font-weight:inherit}.venue{color:var(--soft)}

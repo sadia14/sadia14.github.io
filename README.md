@@ -5,7 +5,7 @@ Personal academic site. Plain HTML, CSS and JavaScript, with no build step.
 - `index.html`: all content. Each tab is one `<section data-tab>`.
 - `style.css`: colours are at the top.
 - `script.js`: tab switching and the home illustration.
-- `logos/`: employer logos in the Experience tab.
+- `logos/`: logos for the Experience and Education tabs.
 - `Sadia_Kamal_CV.pdf`: the public CV. Replace this file to update it.
 
 **Add a paper:** copy an `<li>` in the Publications section and edit it.
