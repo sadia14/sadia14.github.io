@@ -12,3 +12,6 @@ Personal academic site. Plain HTML, CSS and JavaScript, with no build step.
 
 **Publish:** push to `main` in a repository named `sadia14.github.io`, then set
 Settings > Pages > Deploy from a branch > `main` / root.
+
+**After editing `style.css` or `script.js`:** change the `?v=...` value after its name in
+`index.html`, so browsers load the new file instead of a saved copy.
